@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"/>
+
+    <title>Coffe Shop</title>
+</head>
+<body>
+    <header>
+        <div class="topo">
+            <h1>Coffe Shop</h1>
+            <div>
+                <span>
+                    <p><i class="ph-fill ph-map-pin"></i> Cedro, CE</p>
+                </span>
+                <span>
+                    <i class="ph-fill ph-shopping-cart"></i>
+                </span>
+            </div>            
+        </div>
+
+        <div class="principal">
+            <div class="texto-principal">
+                <h2>Encontre o café perfeito para qualquer hora do dia</h2>
+                <p class="paragrafo1">Com o Coffe Shop, você tem acesso aos mais variados tipos de café do mercado.</p>
+                <div class="topics">
+                    <div>
+                        <span><i class="ph-fill ph-shopping-cart"></i></span>
+                        <p>Compra simples e segura</p>
+                    </div>
+                    <div>
+                        <span><i class="ph-fill ph-package"></i></span>
+                        <p>Embalagem que mantém o café intacto</p>
+                    </div>
+                    <div>
+                        <span><i class="ph-fill ph-timer"></i></span>
+                        <p>Entrega rápida e rastreada</p>
+                    </div>
+                    <div>
+                        <span><i class="ph-fill ph-coffee"></i></span>
+                        <p>O café chega fresquinho até você</p>
+                    </div>
+                </div>
+                <div class="container-header-btn">
+                    <input type="button" value="Comprar" class="header-btn" id="comprar">
+                    <input type="button" value="Explorar" class="header-btn" id="explorar">
+                </div>
+            </div>
+
+            <img src="./assets/img/Objects.png" alt="Copo de café">
+        </div>
+    </header>
+
+    <main>
+        <h2>Nossos Cafés</h2>
+
+        <section class="grid-container">
+            <div class="card">
+                <img src="./assets/icons/expresso-tradicional.png" alt="Expresso Tradicional">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                </div>
+                <h3 class="card-title">Expresso Tradicional</h3>
+                <p>O tradicional café feito com água quente e grãos moídos.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/expresso-americano.png" alt="Expresso Americano">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                </div>
+                <h3 class="card-title">Expresso Americano</h3>
+                <p>Expresso diluído, menos intenso que o tradicional.</p>
+                <div class="card-inputs">
+                    <p class="price">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/expresso-cremoso.png" alt="Expresso Cremoso">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                </div>
+                <h3 class="card-title">Expresso Cremoso</h3>
+                <p>Café expresso tradicional com espuma cremosa.</p>
+                <div class="card-inputs">
+                    <p class="price">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/expresso-gelado.png" alt="Expresso Gelado">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                    <span>Gelado</span>
+                </div>
+                <h3 class="card-title">Expresso Gelado</h3>
+                <p>Bebida preparada com café expresso e cubos de gelo.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/cafe-com-leite.png" alt="Café com Leite">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                    <span>Com Leite</span>
+                </div>
+                <h3 class="card-title">Café com Leite</h3>
+                <p>Meio a meio de expresso tradicional com leite vaporizado.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+ 
+            <div class="card">
+                <img src="./assets/icons/latte.png" alt="Latte">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                    <span>Com Leite</span>
+                </div>
+                <h3 class="card-title">Latte</h3>
+                <p>Uma dose de café expresso com o dobro de leite e espuma cremosa.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/capuccino.png" alt="Capuccino">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                    <span>Com Leite</span>
+                </div>
+                <h3 class="card-title">Capuccino</h3>
+                <p>Bebida com canela feita de doses iguais de café, leite e espuma.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/macchiato.png" alt="Macchiato">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                    <span>Com Leite</span>
+                </div>
+                <h3 class="card-title">Macchiato</h3>
+                <p>Café expresso misturado com um pouco de leite quente e espuma.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/mocaccino.png" alt="Moccaccino">
+                <div class="green-tags">
+                    <span>Tradicional</span>
+                    <span>Com Leite</span>
+                </div>
+                <h3 class="card-title">Mocaccino</h3>
+                <p>Café expresso com calda de chocolate, pouco leite e espuma.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/chocolate-quente.png" alt="Chocolate Quente">
+                <div class="green-tags">
+                    <span>Especial</span>
+                    <span>Com Leite</span>
+                </div>
+                <h3 class="card-title">Chocolate Quente</h3>
+                <p>Bebida feita com chocolate dissolvido no leite quente e cremoso.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/cubano.png" alt="Cubano">
+                <div class="green-tags">
+                    <span>Especial</span>
+                    <span>Alcoólico</span>
+                    <span>Gelado</span>
+                </div>
+                <h3 class="card-title">Cubano</h3>
+                <p>Drink gelado de café expresso com rum, creme de leite e hortelã.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/havaiano.png" alt="Havaiano">
+                <div class="green-tags">
+                    <span>Especial</span>
+                </div>
+                <h3 class="card-title">Havaiano</h3>
+                <p>Bebida adocicada preparada com café e leite de coco.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/arabe.png" alt="Café Árabe">
+                <div class="green-tags">
+                    <span>Especial</span>
+                </div>
+                <h3 class="card-title">Árabe</h3>
+                <p>Bebida preparada com grãos de café árabe e especiarias.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/icons/irlandes.png" alt="Café Irlandês">
+                <div class="green-tags">
+                    <span>Especial</span>
+                    <span>Alcoólico</span>
+                </div>
+                <h3 class="card-title">Irlandês</h3>
+                <p>Bebida à base de café, uísque irlandês, açúcar e chantilly.</p>
+                <div class="card-inputs">
+                    <p class="preco">R$<span> 9,90</span></p>
+                    <div class="adicionar">
+                        <button>-</button><span>1</span><button>+</button>
+                    </div>
+                    <button class="card-buy"><i class="ph-fill ph-shopping-cart"></i></button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-text">
+            <h2>Coffee Shop</h2>
+            <p>Com o Coffe Shop você tem acesso aos mais variados tipos de cafés do mercado.</p>
+        </div>
+
+        <div class="copyright">
+            <p>Todos os direitos reservados 2025 - <b>Coffe Shop</b></p>
+            
+            <div>
+                <p>Voltar ao topo</p>
+                <button><i class="ph ph-arrow-up"></i></button>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
